@@ -4,7 +4,7 @@
 
 # history_exp 索引（GLM-5.2 / Ascend 910C 实验归档）
 
-整理时间：2026-10-11；2026-11-02 完成第二轮归档。两轮均将原 `current_exp/` 全部清空并按下表归类到此目录。
+整理时间：2026-10-11；2026-11-02 完成第二轮归档；2026-12-14 归档第三轮负载均衡 / EPLB / global-K 实验。
 **所有搬运都是同盘 `mv`（不改字节、不占额外空间）**，各目录内部的相对结构保持原样。
 
 ```
@@ -18,6 +18,7 @@ history_exp/
 ├── 07_PD共置与EPLB负优化_2026-10-11/  PD 共置、Q4 联合实验、EPLB 负优化与层级偏移
 ├── 08_MTP推测解码续_2026-10-11/      MTP 快速验证、Q1 MTP 汇总与后续补测
 ├── 09_自主探索与ChunkSize_2026-10-12/ MTP/ChunkSize 自主探索及低并发预实验
+├── 10_负载均衡与EPLB_2026-11-23/    Online 决策、global-K、EP32 在线 EPLB 与最终矩阵
 ├── 90_文档归档/                      方案、需求、总结、分析报告
 └── 91_工具/                          通用脚本与依赖
 ```
@@ -76,6 +77,12 @@ history_exp/
 **内容**：`autonomous_20261012/` 保存 MTP/ChunkSize 自主探索、网络依据、权重恢复、原始结果与最终总结；`Qchunksize/` 保存 ChunkSize 四档、五场景及复测数据。
 **状态**：ChunkSize 正式 W1 要求为并发 32/64，本轮实际主要为并发 2/4 的低并发预实验；MTP 和 ChunkSize 的未完成项在各自索引中明确标注。
 **入口**：`autonomous_20261012/README.md`、`autonomous_20261012/自主实验最终总结.md`、`Qchunksize/ChunkSize要求与自主探索偏差.md`、`Qchunksize/ChunkSize自主实验实测.md`。
+
+
+## 10_负载均衡与EPLB_2026-11-23
+**内容**：`current_exp/` 保存 2026-11 的完整精选实验快照，包括单卡/16 卡基线、Prefill copy-aware、online decision、全组固定 K 槽、两卡回本、原生 258 编号、统一 adapter、服务 local-backfill、32K 挂起修复、EP32 单次 DeepEP 改道、在线 EPLB +32 和 1000 迭代复测。
+**关键结论**：全组 K 槽和原生单 dispatch 改道已功能跑通；最终 K=2 比原版慢约 4.4%–4.7%。调好重排周期的 EPLB +32 在正式样本中快 4.85%–7.34%，但重排约 24.4–24.7 s、每轮 496 条校准请求，成本未计入正式表中。
+**入口**：`EPLB实验详细报告_2026-12-14.md`、`current_exp/20261123_full_eplb_summary/README.md`、`current_exp/20261123_ep32_native_reroute_and_online_eplb/REPORT_FOR_REVIEW.md`、`current_exp/20261123_ep32_eplb1000/REPORT_FOR_REVIEW.md`。
 
 ---
 
