@@ -1,0 +1,149 @@
+{
+  "files": [
+    {
+      "bytes": 201,
+      "path": "CHECKS/image_digest.txt",
+      "sha256": "1176b196c570a3d6a07a3b407610cee64c404ed6443c19c8aa15cee1cdfcfea4"
+    },
+    {
+      "bytes": 1763,
+      "path": "CHECKS/output_correctness_v2.json",
+      "sha256": "7f95624b7ff2124ba9efac3aa8094625bf73f98c4ac8d27cf21d2473fc51d60c"
+    },
+    {
+      "bytes": 2693,
+      "path": "CHECKS/plan_hash_validation_v2.json",
+      "sha256": "8cccdd3def6898ab02128672c978d9cac46ea525a34b660a994f7935475506be"
+    },
+    {
+      "bytes": 133,
+      "path": "CHECKS/slot_budget_validation_v2.json",
+      "sha256": "f08a281c2d05f8d081a56513ca6979c9ad77d77c4f90a39c6ca72f7793a9b7c6"
+    },
+    {
+      "bytes": 535,
+      "path": "CHECKS/split_path_functional_validation.json",
+      "sha256": "688cc5f1df9a2c3cc4bb5232b3d91cf62559045c0acf9fadba130866a96a5869"
+    },
+    {
+      "bytes": 92,
+      "path": "CHECKS/task_ledger_validation_v2.json",
+      "sha256": "3ea4aea2497a5454e61726ab1f0e3ccf7bc5f80a72f9ac90f0bf5d66fab077ce"
+    },
+    {
+      "bytes": 1080,
+      "path": "CODE_STATE.json",
+      "sha256": "f02011733f94d5b1ca2c6aab4f818e42de4e044e339fb78aa0960542250e6ab9"
+    },
+    {
+      "bytes": 8380,
+      "path": "COMMANDS/build_m3_2_cost_model.py",
+      "sha256": "b7859c9cd2de3122d9b83350d89360e1dcab8f981d1fa2e1b1496036ae60b421"
+    },
+    {
+      "bytes": 9866,
+      "path": "COMMANDS/gated_planner_v2.py",
+      "sha256": "135bcd35a42b07af5a1e5c3ba00e2b1c474922a2ed41e4475329c21bbfb290bd"
+    },
+    {
+      "bytes": 30250,
+      "path": "COMMANDS/m32_hook.py",
+      "sha256": "ed2996418626ed6f177451d570564afc5af73fa4e887426541e0f857c22a87b6"
+    },
+    {
+      "bytes": 1259,
+      "path": "COMMANDS/reproduce_m3_2.sh",
+      "sha256": "97a064d06db72b084c84c7520997048db22cb79de73c694404663bb0f9697579"
+    },
+    {
+      "bytes": 2747,
+      "path": "COMMANDS/request_with_marker.py",
+      "sha256": "05777e2d988565634c3872ebeba8f42b99d86dec2ed25e9751bcd22a8bbebec1"
+    },
+    {
+      "bytes": 1051,
+      "path": "ENVIRONMENT.json",
+      "sha256": "536598e1bae33a7afdb77aa54d8bee9da93525e5696cad03e9ea08062369050e"
+    },
+    {
+      "bytes": 174,
+      "path": "LAUNCH_CONFIGS/forward_hooks.json",
+      "sha256": "5b681f5f054d1f6afc7395b290c2e177fe40f07bdfdb7714a8328ca58ccca539"
+    },
+    {
+      "bytes": 3545,
+      "path": "LAUNCH_CONFIGS/serve_m32.sh",
+      "sha256": "ef43ce44145f8ce4da81aa0415e29bc326817146017734abe56642d99dc4b2f1"
+    },
+    {
+      "bytes": 714,
+      "path": "MODEL_CONFIG.json",
+      "sha256": "65841f58c3d641dbedb7b470fe6e183dfb08caa85de133605a0fc4965f315932"
+    },
+    {
+      "bytes": 776,
+      "path": "README.md",
+      "sha256": "423f95a9ea4acdf122a97834fed7094193407d55594e6ea69b891e81974d6450"
+    },
+    {
+      "bytes": 274,
+      "path": "REMOTE_ONLY.md",
+      "sha256": "1a38a42b6ef5f1e5e25331871c1b1d065af796dda8c79e553c8d4db22fb9d996"
+    },
+    {
+      "bytes": 9842,
+      "path": "REPORT/M3_2_SPLIT_PATH_REPORT.md",
+      "sha256": "bfd84f045f0a18068e28f42903dc86194613f291375d47b00d87bfd68c44fb3a"
+    },
+    {
+      "bytes": 441,
+      "path": "RESULTS/STAGE_STATUS.json",
+      "sha256": "ae44570b0b4096d361e44c7fc1ba25931ea111d0272359324cf1303e79d1c9ec"
+    },
+    {
+      "bytes": 3048,
+      "path": "RESULTS/gated_plan_32k_replay_v2.json",
+      "sha256": "cffa407d45e2238bd5f680080ddc9f24ae5740e0f7a61ce32fa05c90d444775e"
+    },
+    {
+      "bytes": 3,
+      "path": "RESULTS/install_events_v2.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 716,
+      "path": "RESULTS/overlap_probe_deepep.json",
+      "sha256": "776cfd5fd880cdec335bed68a2e49f8d9c818c09b88e6023519521b7e071f9a3"
+    },
+    {
+      "bytes": 3,
+      "path": "RESULTS/reuse_events_v2.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 25757,
+      "path": "RESULTS/split_cost_model_w4a8.json",
+      "sha256": "f6aff7d1c058c9104a70ea02ff6264b84ccd459436d3126104f80763a429ee74"
+    },
+    {
+      "bytes": 13220,
+      "path": "SUMMARY.json",
+      "sha256": "568a59c14bbd6084a3b7a600e8acad1a66997a68aa0e19d70e12b87f42318c7e"
+    },
+    {
+      "bytes": 771,
+      "path": "TRACE_MANIFEST.json",
+      "sha256": "dee82fcca463ced658f5c3161efe2c1186da62093a0dde0602ca47f2bce08a04"
+    },
+    {
+      "bytes": 2129,
+      "path": "control/three_candidates.json",
+      "sha256": "593576469765cdbe5ce1d21a8eda7e0b41b453824c2484289798fdd7dd3ca53b"
+    },
+    {
+      "bytes": 2402,
+      "path": "tests/test_m3_2.py",
+      "sha256": "58bfab4f0886067c5af2543d249c7fbb4e3234e42bebe4f809ee238f0e76d08c"
+    }
+  ]
+}

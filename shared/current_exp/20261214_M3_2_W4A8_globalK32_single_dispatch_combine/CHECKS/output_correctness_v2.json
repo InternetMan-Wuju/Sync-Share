@@ -1,0 +1,43 @@
+{
+  "16k": {
+    "q0": "87c6e405d249665de5a43c00ffb055ae699df0ff34d00c02e5b47ef4bb6528cd",
+    "split": "87c6e405d249665de5a43c00ffb055ae699df0ff34d00c02e5b47ef4bb6528cd"
+  },
+  "32k": {
+    "q0": "7beefbbfc77a65407893716b5059f254c41fd7149e5f9cd297f4c5273134a131",
+    "split": "7beefbbfc77a65407893716b5059f254c41fd7149e5f9cd297f4c5273134a131"
+  },
+  "8k": {
+    "first_q0_cold_hash": "a60cb8c460c33ee92420420e570e0e1affa5b330ffffb7d36cbc610c73e52690",
+    "q0_hashes": [
+      "a60cb8c460c33ee92420420e570e0e1affa5b330ffffb7d36cbc610c73e52690",
+      "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6"
+    ],
+    "split_hashes": [
+      "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6"
+    ],
+    "steady_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6"
+  },
+  "note": "Token IDs match steady original path for 8K/16K/32K. Per-layer hidden outputs are not bitwise identical because W4A8 grouped-matmul grouping changes when tasks are rerouted.",
+  "ok": true,
+  "per_layer_numerical_difference": {
+    "17/137": {
+      "max_abs_p50": 0.0091552734375,
+      "nrmse_p50": 0.3546577990055084
+    },
+    "19/16": {
+      "max_abs_p50": 0.060455322265625,
+      "nrmse_p50": 0.6391969919204712
+    },
+    "21/136": {
+      "max_abs_p50": 0.00799560546875,
+      "nrmse_p50": 0.09984920918941498
+    }
+  },
+  "token_level_match": true
+}

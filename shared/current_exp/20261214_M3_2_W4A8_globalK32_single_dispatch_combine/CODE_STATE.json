@@ -1,0 +1,18 @@
+{
+  "campaign_sha256": {
+    "COMMANDS/build_m3_2_cost_model.py": "b7859c9cd2de3122d9b83350d89360e1dcab8f981d1fa2e1b1496036ae60b421",
+    "COMMANDS/gated_planner_v2.py": "135bcd35a42b07af5a1e5c3ba00e2b1c474922a2ed41e4475329c21bbfb290bd",
+    "COMMANDS/reproduce_m3_2.sh": "97a064d06db72b084c84c7520997048db22cb79de73c694404663bb0f9697579",
+    "LAUNCH_CONFIGS/forward_hooks.json": "5b681f5f054d1f6afc7395b290c2e177fe40f07bdfdb7714a8328ca58ccca539",
+    "LAUNCH_CONFIGS/serve_m32.sh": "ef43ce44145f8ce4da81aa0415e29bc326817146017734abe56642d99dc4b2f1",
+    "control/three_candidates.json": "593576469765cdbe5ce1d21a8eda7e0b41b453824c2484289798fdd7dd3ca53b",
+    "plugin/m32_hook.py": "ed2996418626ed6f177451d570564afc5af73fa4e887426541e0f857c22a87b6"
+  },
+  "image_git_commit": "94602c9c2b7cbdb8efd5c52802dac6a1c180089e",
+  "image_worktree_dirty": true,
+  "note": "Pre-existing image dirty state; not modified or cleaned. Campaign changes are mounted forward-hook and command files only.",
+  "status_short": [
+    "M python/pyproject.toml",
+    "D python/pyproject_npu.toml"
+  ]
+}

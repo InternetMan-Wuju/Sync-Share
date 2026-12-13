@@ -1,0 +1,27 @@
+{
+  "acl_format_mode": "SGLANG_NPU_DISABLE_ACL_FORMAT_WEIGHT=1",
+  "campaign": "20261214_061114_M3_2_W4A8_globalK32_single_dispatch_combine",
+  "campaign_path": "/home/chengyetai/workspace/current_exp/20261214_061114_M3_2_W4A8_globalK32_single_dispatch_combine",
+  "cann": "9.0.0",
+  "deep_ep": "1.0.0+d9261669.cann.9.0.0.b250",
+  "global_K": 32,
+  "hbm_mib_per_chip": 65536,
+  "host": "npu1-23",
+  "image": "quay.io/ascend/sglang:v0.5.20-cann9.0.0-a3",
+  "image_id": "sha256:618e95de519b050855cbc2ed469f608fae43f9fbecb74b6c237fc15d9d3f4e0d",
+  "image_repo_digest": "quay.io/ascend/sglang@sha256:0756b534a0379863c435ec8b7896ba17a18fccda2c8889326fb1dc9453de9be4",
+  "npu_count": 16,
+  "npu_model": "Ascend910",
+  "os": "openEuler 22.03 SP4 / Linux 5.10.0-216.0.0.115.oe2203sp4.aarch64",
+  "parallelism": {
+    "dp": 1,
+    "ep": 16,
+    "nnodes": 1,
+    "tp": 16
+  },
+  "python_container": "3.11.15",
+  "service_state_after_run": "stopped; npu-smi reports no running processes",
+  "sglang": "0.5.20",
+  "torch": "2.10.0+cpu",
+  "torch_npu": "2.10.0"
+}

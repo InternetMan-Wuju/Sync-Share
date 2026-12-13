@@ -1,0 +1,24 @@
+{
+  "architecture": "GlmMoeDsaForCausalLM",
+  "config_sha256": "817f5fb39ca5d4c4b5648de89ca00deaea7537d8c2f130172a459252a05c1073",
+  "expert_state_bytes": 19038208,
+  "expert_state_fields": [
+    "w13_weight",
+    "w13_weight_scale",
+    "w13_weight_offset",
+    "w13_scale_bias",
+    "w2_weight",
+    "w2_weight_scale",
+    "w2_weight_offset",
+    "w2_scale_bias"
+  ],
+  "first_k_dense_replace": 3,
+  "moe_layers": 75,
+  "num_hidden_layers": 78,
+  "num_routed_experts": 256,
+  "path": "/data_lib/data/models/GLM-5.2-w4a8",
+  "quant_description_sha256": "fe2531095c6ff6e674c8f5e4a21c7ec354dd6d003e60aaf4450087a0e4344b70",
+  "runtime_acl_format": "ND",
+  "runtime_weight_dtype": "int32 packed W4A8",
+  "top_k": 8
+}

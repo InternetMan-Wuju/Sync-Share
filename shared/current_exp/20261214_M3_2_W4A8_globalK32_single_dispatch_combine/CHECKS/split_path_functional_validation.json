@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "mode": "FULL_75_LAYER_SERVICE_WITH_3_DEBUG_ACTIONS",
+  "single_dispatch": true,
+  "single_combine": true,
+  "independent_replica_dispatcher": false,
+  "communication_id_remap": "e -> (e//16)*17 + e%16",
+  "replica_comm_id": "owner_rank*17+16",
+  "local_experts_per_rank": 17,
+  "num_communication_experts": 272,
+  "actions": [[17, 137], [19, 16], [21, 136]],
+  "other_layers": "q=0 original path",
+  "task_conservation": true,
+  "q0_fallback": true,
+  "output_token_ids_match": true,
+  "overlap": "OVERLAP_UNSAFE"
+}

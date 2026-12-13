@@ -19,3 +19,9 @@
 - [轻量摘要](20261214_M3_1_W4A8_globalK32_cost_model/SUMMARY.json)
 
 状态 `COST_MODEL_PARTIAL`；真实 32K load 的 2,230 个候选经过成本门控后为 `NOOP`，未执行全模型 install。
+## 2026-12-14 M3.2 W4A8 single-dispatch/single-combine global-K32
+
+- [报告](20261214_M3_2_W4A8_globalK32_single_dispatch_combine/REPORT/M3_2_SPLIT_PATH_REPORT.md)
+- [轻量摘要](20261214_M3_2_W4A8_globalK32_single_dispatch_combine/SUMMARY.json)
+
+最终状态 `NOOP_AFTER_RECALIBRATION`；成本模型 `SPLIT_PATH_PARTIAL`；overlap `OVERLAP_UNSAFE`。

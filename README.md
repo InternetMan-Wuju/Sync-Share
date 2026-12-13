@@ -10,6 +10,7 @@
 
 ## 当前内容
 
+- [M3.2 W4A8 single-dispatch/single-combine global-K32（2026-12-14）](shared/current_exp/20261214_M3_2_W4A8_globalK32_single_dispatch_combine/REPORT/M3_2_SPLIT_PATH_REPORT.md)：272 通信专家单次 dispatch/combine；真实 split 成本后仍为 `NOOP_AFTER_RECALIBRATION`，DeepEP/HCCL overlap 为 `OVERLAP_UNSAFE`。
 - [M3.1 W4A8 global-K32 成本模型与 gated planner（2026-12-14）](shared/current_exp/20261214_M3_1_W4A8_globalK32_cost_model/REPORT/M3_1_COST_MODEL_REPORT.md)：W4A8 真实 8 字段 expert-state 微基准；32K 真实 load 的 2,230 个候选经门控为 `NOOP`，未执行全模型 install。
 - [EP32 单次 DeepEP 改道与在线 EPLB（2026-11-23）](handoff/2026-11-23_ep32_native_reroute_and_online_eplb.md)是当前执行入口。正式比较原版、带兼容补丁且完成在线重排的 EPLB +32、我方可配置 K 真改道。
 - [EP32 原生单次改道与在线 EPLB 结果](shared/current_exp/20261123_ep32_native_reroute_and_online_eplb/REPORT_FOR_REVIEW.md)：`3512cae` 基线；我方针 K=1/K=2 使用同一轮 DeepEP dispatch，EP32 K=2 三档完成；EPLB +32 在双节点完成在线重排后三档通过。8K K=2 存在有界数值 token 差异，16K/32K 输出 ID 一致。

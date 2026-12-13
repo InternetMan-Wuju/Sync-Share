@@ -1,0 +1,15 @@
+{
+  "commit_pause": null,
+  "communication_contention": "UNSAFE",
+  "copy_wall_time": null,
+  "deepEP_hccl_foreground_tested": true,
+  "evidence_log": "/mnt/nvme1/chengyetai/data_lib/cyt/workspace/current_exp/20261214_061114_M3_2_W4A8_globalK32_single_dispatch_combine/LOGS/m32_final_measure/server.log",
+  "exposed_copy_time": null,
+  "fallback": "chunk_boundary_or_request_boundary_commit_only",
+  "overlap_ratio": null,
+  "ready_wait": null,
+  "reason": "Invalid attr=601 on aclnnCamMoeCombineNormal during concurrent migration-group P2P; subsequent vector-core/HCCL watchdog failures",
+  "scope": "background_slot_install_p2p_vs_real_deepep_forward",
+  "stale_map_duration": null,
+  "status": "OVERLAP_UNSAFE"
+}

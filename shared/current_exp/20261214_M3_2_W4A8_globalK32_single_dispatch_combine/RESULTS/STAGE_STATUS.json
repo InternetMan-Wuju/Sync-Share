@@ -1,0 +1,15 @@
+{
+  "K_used": 0,
+  "accepted": 0,
+  "actions_evaluated": 2230,
+  "cost_model_status": "SPLIT_PATH_PARTIAL",
+  "defer": 43,
+  "final_status": "NOOP_AFTER_RECALIBRATION",
+  "formal_performance_matrix_executed": false,
+  "full_install_executed": false,
+  "gated_plan_status": "NOOP",
+  "overlap_status": "OVERLAP_UNSAFE",
+  "reason": "no_candidate_can_recover_install_cost",
+  "rejected": 2187,
+  "single_dispatch_single_combine_ready": true
+}
