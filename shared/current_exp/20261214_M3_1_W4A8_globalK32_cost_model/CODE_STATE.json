@@ -1,0 +1,22 @@
+{
+  "campaign_sha256": {
+    "COMMANDS/build_cost_model.py": "f31b8fad4290c942979b0706715c7e33d6db6afeb3b015c8d3203a4af5e74242",
+    "COMMANDS/cost_hook.py": "d847c19799a1deea67ef2bd9f68cffc66b35d66592cfa9405d56e4f6e83934a1",
+    "COMMANDS/gated_planner.py": "e1c73070e6589142a8b0525c7230d6feb333c766c2d9a331a433adffdb33c593",
+    "LAUNCH_CONFIGS/forward_hooks.json": "ee03ee6e701ca0fba0336a84d89f575e0492722d55dd3b46f864dacee43a929e",
+    "LAUNCH_CONFIGS/serve_cost_microbench.sh": "f18962bab5e29c523b071ef865a1978ba406edd359c0861b2a610fe654278917"
+  },
+  "image_git_commit": "94602c9c2b7cbdb8efd5c52802dac6a1c180089e",
+  "image_worktree_dirty": true,
+  "note": "Pre-existing image dirty state. Not modified or cleaned by this campaign.",
+  "relevant_sha256": {
+    "/usr/local/python3.11.15/lib/python3.11/site-packages/torch_npu/distributed/distributed_c10d.py": "39f6027fa11a7fd28f76948e2b6d9cc0fbb7eeae62e2e1bee335bc0af194a693",
+    "python/sglang/srt/eplb/eplb_manager.py": "77f0bf14a9fc120a8d0e977f7dbc38ccc089093549cc4b29af944a449f840915",
+    "python/sglang/srt/eplb/expert_location_updater.py": "b1e03dd4a8dc42d3987c16e3b0fa6dafa40e21f1f0363763bb673cf67a03199c",
+    "python/sglang/srt/layers/moe/ep_moe/layer.py": "99ee4ad9d9f7c40eaa7bb873b5481a287067863c1eac5ba0221b751acdfbab85"
+  },
+  "status_short": [
+    "M python/pyproject.toml",
+    "D python/pyproject_npu.toml"
+  ]
+}

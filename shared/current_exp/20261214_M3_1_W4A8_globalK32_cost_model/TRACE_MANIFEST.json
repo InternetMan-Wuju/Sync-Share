@@ -1,0 +1,20 @@
+{
+  "input_trace": {
+    "input_tokens": 32768,
+    "path": "INPUTS/real_load_prefill_32k.json",
+    "sha256": "da110c4e51cb4c7aca2a65b2f8d91627b6ced0594841de547cb9962947fb001e"
+  },
+  "input_trace_hash": "cd222160c6815f5ce8db984894f40d40880333dfed62139a23b4ffa0464fafe1",
+  "load_matrix_sha256": "8029110ee6118f35d897dbf80443968ee9e3b469f0417f5bde02509b2b22747e",
+  "map_generation": 1,
+  "map_hash": "7e31de1a0e550cc15cc9eacf1e28bb00b96f1bbb263a3bad84e4858c0bdea7f2",
+  "source_campaign": "20261214_050931_M3_W4A8_load_globalK32",
+  "ungated_actions": 2230,
+  "ungated_plan_hash": "74735f3cf75536bd3e6af01fe2745a0bc7d797101502e8d9bd516bf501bead99",
+  "ungated_plan_sha256": "f0c4541aa72466410d1a0827668c34c4bd51891203dbfce94db68493ed695207",
+  "ungated_status": [
+    "PLANNER_DRY_RUN_ONLY",
+    "UNEXECUTED",
+    "NOT_YET_COST_GATED"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "acl_format_mode": "SGLANG_NPU_DISABLE_ACL_FORMAT_WEIGHT=1",
+  "aggregate": {
+    "cold_install_s": {
+      "max": 0.11727978801354766,
+      "n": 80,
+      "p50": 0.0015144479693844914,
+      "p95": 0.11727379821240902
+    },
+    "cross_layer_reinstall_s": {
+      "max": 0.11131106782704592,
+      "n": 80,
+      "p50": 0.0016116539482027292,
+      "p95": 0.1112765979487449
+    },
+    "ready_wait_s": {
+      "max": 0.11705954582430422,
+      "n": 80,
+      "p50": 0.0013784159673377872,
+      "p95": 0.11705655581317842
+    },
+    "slot_copy_s": {
+      "max": 0.0021519178990274668,
+      "n": 80,
+      "p50": 0.0,
+      "p95": 0.00016967207193374634
+    },
+    "sync_commit_s": {
+      "max": 0.011668937979266047,
+      "n": 80,
+      "p50": 0.004909705952741206,
+      "p95": 0.011572317918762565
+    },
+    "transfer_s": {
+      "max": 0.11464759591035545,
+      "n": 80,
+      "p50": 6.290047895163298e-05,
+      "p95": 0.0010420489124953747
+    },
+    "warm_reuse_s": {
+      "max": 9.294110350310802e-05,
+      "n": 80,
+      "p50": 3.623007796704769e-05,
+      "p95": 7.008085958659649e-05
+    }
+  },
+  "all_rank_hash_consistent": true,
+  "all_ready": true,
+  "cold_action": {
+    "expert": 26,
+    "expert_load": 9350,
+    "generation": 1,
+    "layer": 0,
+    "lease": {
+      "expert": 26,
+      "generation": 1,
+      "layer": 0,
+      "owner_rank": 6,
+      "slot_id": 12
+    },
+    "main_tasks": 682,
+    "owner_rank": 6,
+    "q": 8668,
+    "replica_tasks": 8668,
+    "slot_id": 12,
+    "slot_reuse": false,
+    "source_rank": 1,
+    "split_ratio": 0.9270588235294117,
+    "state_reuse": false,
+    "target_rank": 6
+  },
+  "cross_action": {
+    "expert": 176,
+    "expert_load": 625,
+    "generation": 2,
+    "layer": 2,
+    "lease": {
+      "expert": 176,
+      "generation": 2,
+      "layer": 2,
+      "owner_rank": 6,
+      "slot_id": 12
+    },
+    "main_tasks": 12,
+    "owner_rank": 6,
+    "q": 613,
+    "replica_tasks": 613,
+    "slot_id": 12,
+    "slot_reuse": true,
+    "source_rank": 11,
+    "split_ratio": 0.9808,
+    "state_reuse": false,
+    "target_rank": 6
+  },
+  "errors": [],
+  "field_names": [
+    "w13_weight",
+    "w13_weight_scale",
+    "w13_weight_offset",
+    "w13_scale_bias",
+    "w2_weight",
+    "w2_weight_scale",
+    "w2_weight_offset",
+    "w2_scale_bias"
+  ],
+  "hbm_max_allocated": 36891299840,
+  "mode": "W4A8_ND_TRANSFER_REAL_EXPERT_STATE",
+  "overlap_probe": {
+    "communication_contention": "NOT_MEASURED",
+    "copy_wall_ms": 0.4411599934101105,
+    "exposed_copy_ms": 11.081299990415573,
+    "observed_window_ms": 11.522459983825684,
+    "overlap_ratio": 0.0,
+    "ready_wait_ms": null,
+    "reason": "DeepEP/HCCL foreground overlap not exercised",
+    "scope": "local_copy_vs_matmul",
+    "status": "OVERLAP_PARTIAL"
+  },
+  "repeats": 5,
+  "transfer_bytes_per_action": 19038208,
+  "world_size": 16
+}

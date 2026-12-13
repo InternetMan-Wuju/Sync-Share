@@ -1,0 +1,137 @@
+{
+  "acl_format_mode": "SGLANG_NPU_DISABLE_ACL_FORMAT_WEIGHT=1",
+  "field_count": 8,
+  "field_meta": {
+    "w13_scale_bias": {
+      "contiguous": true,
+      "dtype": "torch.float32",
+      "format": 2,
+      "nbytes": 16384,
+      "shape": [
+        4096
+      ],
+      "storage_offset": 40960,
+      "stride": [
+        1
+      ]
+    },
+    "w13_weight": {
+      "contiguous": true,
+      "dtype": "torch.int32",
+      "format": 2,
+      "nbytes": 12582912,
+      "shape": [
+        6144,
+        512
+      ],
+      "storage_offset": 31457280,
+      "stride": [
+        512,
+        1
+      ]
+    },
+    "w13_weight_offset": {
+      "contiguous": true,
+      "dtype": "torch.float32",
+      "format": 2,
+      "nbytes": 16384,
+      "shape": [
+        4096,
+        1
+      ],
+      "storage_offset": 40960,
+      "stride": [
+        1,
+        1
+      ]
+    },
+    "w13_weight_scale": {
+      "contiguous": true,
+      "dtype": "torch.int64",
+      "format": 2,
+      "nbytes": 32768,
+      "shape": [
+        1,
+        4096
+      ],
+      "storage_offset": 40960,
+      "stride": [
+        4096,
+        1
+      ]
+    },
+    "w2_scale_bias": {
+      "contiguous": true,
+      "dtype": "torch.float32",
+      "format": 2,
+      "nbytes": 24576,
+      "shape": [
+        6144
+      ],
+      "storage_offset": 61440,
+      "stride": [
+        1
+      ]
+    },
+    "w2_weight": {
+      "contiguous": true,
+      "dtype": "torch.int32",
+      "format": 2,
+      "nbytes": 6291456,
+      "shape": [
+        2048,
+        768
+      ],
+      "storage_offset": 15728640,
+      "stride": [
+        768,
+        1
+      ]
+    },
+    "w2_weight_offset": {
+      "contiguous": true,
+      "dtype": "torch.float32",
+      "format": 2,
+      "nbytes": 24576,
+      "shape": [
+        6144,
+        1
+      ],
+      "storage_offset": 61440,
+      "stride": [
+        1,
+        1
+      ]
+    },
+    "w2_weight_scale": {
+      "contiguous": true,
+      "dtype": "torch.int64",
+      "format": 2,
+      "nbytes": 49152,
+      "shape": [
+        1,
+        6144
+      ],
+      "storage_offset": 61440,
+      "stride": [
+        6144,
+        1
+      ]
+    }
+  },
+  "field_names": [
+    "w13_weight",
+    "w13_weight_scale",
+    "w13_weight_offset",
+    "w13_scale_bias",
+    "w2_weight",
+    "w2_weight_scale",
+    "w2_weight_offset",
+    "w2_scale_bias"
+  ],
+  "ok": true,
+  "owner_rank": 6,
+  "required_fields_present": true,
+  "source_rank": 1,
+  "transfer_bytes_per_action": 19038208
+}

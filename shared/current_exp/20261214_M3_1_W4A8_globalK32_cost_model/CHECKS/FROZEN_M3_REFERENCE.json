@@ -1,0 +1,35 @@
+{
+  "source_campaign": "/home/chengyetai/workspace/current_exp/20261214_050931_M3_W4A8_load_globalK32",
+  "plan_status": [
+    "PLANNER_DRY_RUN_ONLY",
+    "UNEXECUTED",
+    "NOT_YET_COST_GATED"
+  ],
+  "files": [
+    {
+      "path": "RESULTS/load_capture/load_prefill_m3_real_32768_052550.json",
+      "bytes": 77212,
+      "sha256": "da110c4e51cb4c7aca2a65b2f8d91627b6ced0594841de547cb9962947fb001e"
+    },
+    {
+      "path": "RESULTS/planner_prefill_32k/PLAN.json",
+      "bytes": 5647151,
+      "sha256": "f0c4541aa72466410d1a0827668c34c4bd51891203dbfce94db68493ed695207"
+    },
+    {
+      "path": "RESULTS/planner_prefill_32k/VALIDATION.json",
+      "bytes": 2309,
+      "sha256": "076c6cd02b230839e4ef3d5fa42e3badc21bd6df48f13065de40d108fa4eb4a6"
+    },
+    {
+      "path": "RESULTS/planner_prefill_32k/PLAN_REPLAY_REPORT.json",
+      "bytes": 2009,
+      "sha256": "9bec4480f0f1f4d4b718b9a4c77cb258be84963921f7b1ac9424ebea8c2a7989"
+    },
+    {
+      "path": "LOGS/collection_m3_load_capture_v7/observer/rank0.jsonl",
+      "bytes": 2210379,
+      "sha256": "ed2da89c26e390dee8114709a1ca47d6390aacb63b898cea986034177657c58b"
+    }
+  ]
+}

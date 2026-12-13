@@ -1,0 +1,11 @@
+{
+  "communication_contention": "NOT_MEASURED",
+  "copy_wall_ms": 0.4411599934101105,
+  "deepEP_hccl_foreground_tested": false,
+  "exposed_copy_time_ms": 11.081299990415573,
+  "overlap_ratio": 0.0,
+  "ready_wait_ms": null,
+  "reason": "DeepEP/HCCL foreground overlap not exercised",
+  "scope": "local_copy_vs_matmul",
+  "status": "OVERLAP_PARTIAL"
+}

@@ -1,0 +1,149 @@
+{
+  "files": [
+    {
+      "bytes": 1144,
+      "path": "CHECKS/FROZEN_M3_REFERENCE.json",
+      "sha256": "314421cb787c96eb930201d9a4ae6d7b0b12f4f33baf43fb1b4445f0048cb17f"
+    },
+    {
+      "bytes": 2477,
+      "path": "CHECKS/W4A8_FIELD_AUDIT.json",
+      "sha256": "a68b347793461acb1dff20cca46193a734a5d8039ab0bdf1a7e8034534c520e9"
+    },
+    {
+      "bytes": 7644,
+      "path": "CHECKS/code_diff_and_hashes.txt",
+      "sha256": "f5d68aa8af54dca748068ba14277d6a65214af65b8dc312d414d8df7ad9b2be6"
+    },
+    {
+      "bytes": 201,
+      "path": "CHECKS/image_digest.txt",
+      "sha256": "1176b196c570a3d6a07a3b407610cee64c404ed6443c19c8aa15cee1cdfcfea4"
+    },
+    {
+      "bytes": 2693,
+      "path": "CHECKS/plan_hash_validation.json",
+      "sha256": "053569830c4201c07b655f7b1e36e7b03542685b4730f4f68d84fecc153ddfb7"
+    },
+    {
+      "bytes": 133,
+      "path": "CHECKS/slot_budget_validation.json",
+      "sha256": "f08a281c2d05f8d081a56513ca6979c9ad77d77c4f90a39c6ca72f7793a9b7c6"
+    },
+    {
+      "bytes": 92,
+      "path": "CHECKS/task_ledger_validation.json",
+      "sha256": "3ea4aea2497a5454e61726ab1f0e3ccf7bc5f80a72f9ac90f0bf5d66fab077ce"
+    },
+    {
+      "bytes": 1388,
+      "path": "CODE_STATE.json",
+      "sha256": "d6f3cd9f5a6e2e25fd768ce74bbe961fc4f69da41331a02c3bd03e80e82a8c1a"
+    },
+    {
+      "bytes": 7561,
+      "path": "COMMANDS/build_cost_model.py",
+      "sha256": "f31b8fad4290c942979b0706715c7e33d6db6afeb3b015c8d3203a4af5e74242"
+    },
+    {
+      "bytes": 21251,
+      "path": "COMMANDS/cost_hook.py",
+      "sha256": "d847c19799a1deea67ef2bd9f68cffc66b35d66592cfa9405d56e4f6e83934a1"
+    },
+    {
+      "bytes": 16668,
+      "path": "COMMANDS/gated_planner.py",
+      "sha256": "e1c73070e6589142a8b0525c7230d6feb333c766c2d9a331a433adffdb33c593"
+    },
+    {
+      "bytes": 1283,
+      "path": "COMMANDS/reproduce_m3_1.sh",
+      "sha256": "4bbff73865f25c0e30e36122733ef2924251f375a1c642a2d2c0ca07eb768710"
+    },
+    {
+      "bytes": 2747,
+      "path": "COMMANDS/request_with_marker.py",
+      "sha256": "05777e2d988565634c3872ebeba8f42b99d86dec2ed25e9751bcd22a8bbebec1"
+    },
+    {
+      "bytes": 1587,
+      "path": "ENVIRONMENT.json",
+      "sha256": "b62d2b89990fc3916671a84cce41727aecb5e6c3b612db703b45ee264e3b7fa9"
+    },
+    {
+      "bytes": 254,
+      "path": "LAUNCH_CONFIGS/forward_hooks.json",
+      "sha256": "ee03ee6e701ca0fba0336a84d89f575e0492722d55dd3b46f864dacee43a929e"
+    },
+    {
+      "bytes": 3546,
+      "path": "LAUNCH_CONFIGS/serve_cost_microbench.sh",
+      "sha256": "f18962bab5e29c523b071ef865a1978ba406edd359c0861b2a610fe654278917"
+    },
+    {
+      "bytes": 649,
+      "path": "MODEL_CONFIG.json",
+      "sha256": "0a2fcc5e1fe03b12331c99c4f33ac464f1f255a60e4ffb11570110bbe7c2b10f"
+    },
+    {
+      "bytes": 577,
+      "path": "README.md",
+      "sha256": "165a4adfaf1d0eb687657b0a1bf79b99030daf834cbfdcda61a410f399fa67fa"
+    },
+    {
+      "bytes": 323,
+      "path": "REMOTE_ONLY.md",
+      "sha256": "43f39d75bfd6eb1c10551ab3cf3eb9f88ee428c6327ee8951fc9fbc2cf58cb09"
+    },
+    {
+      "bytes": 12538,
+      "path": "REPORT/M3_1_COST_MODEL_REPORT.md",
+      "sha256": "220a3ecd92d52d169212b5aef653139d2e9297ff56a0e0e16334e95b4f27e1bb"
+    },
+    {
+      "bytes": 2861,
+      "path": "RESULTS/cost_microbench_raw.json",
+      "sha256": "d2856a5ca10653674b967351fa0f4b0b477d1fe5f4a0ab2b5ca88c859270f576"
+    },
+    {
+      "bytes": 7450,
+      "path": "RESULTS/cost_model_w4a8.json",
+      "sha256": "d08a0baef08bfbb7ab3406fcb0437890ac56e9d5c4a1483cfeab2a602702bd5c"
+    },
+    {
+      "bytes": 3023,
+      "path": "RESULTS/gated_plan_32k_replay.json",
+      "sha256": "4a23c379dbfce06b3112697da7b8be644c59758327c42651aa40a01b5e8f4cf3"
+    },
+    {
+      "bytes": 3,
+      "path": "RESULTS/install_events.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 350,
+      "path": "RESULTS/overlap_probe.json",
+      "sha256": "e3c8ddb9bd7387262b0153c5750873e444730b925e50c5956107b5cacd44922d"
+    },
+    {
+      "bytes": 3,
+      "path": "RESULTS/reuse_events.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 9196,
+      "path": "SUMMARY.json",
+      "sha256": "167ae1efa65378dfcc6bd86ec0267c25211b025b9543eebd8c8e7cb03a5df55b"
+    },
+    {
+      "bytes": 843,
+      "path": "TRACE_MANIFEST.json",
+      "sha256": "52c9974922cead45760431915b7dbdc2b8c4cacef7a168bf79a1c7e1543561c2"
+    },
+    {
+      "bytes": 3394,
+      "path": "tests/test_gated_planner.py",
+      "sha256": "c9de7ea238dd2406734ad80c6d1882382111dc63859a5a8c8706159d8b65664c"
+    }
+  ]
+}
