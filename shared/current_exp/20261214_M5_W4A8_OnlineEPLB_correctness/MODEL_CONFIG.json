@@ -1,0 +1,1 @@
+{"model":"/data_lib/data/models/GLM-5.2-w4a8","moe_layers":75,"num_experts":256,"top_k":8,"expert_state_bytes":19038208,"action":{"model_layer":17,"plan_layer":14,"expert":137,"source_rank":8,"owner_rank":10,"slot":20,"split":"3/4"}}

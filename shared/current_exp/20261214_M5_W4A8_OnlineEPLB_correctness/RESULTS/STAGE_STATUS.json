@@ -1,0 +1,15 @@
+{
+  "final_decision": "M5_8K_CORRECTNESS_BLOCKER",
+  "overlap_status": "OVERLAP_UNSAFE",
+  "phase1_8k_token_exact": false,
+  "phase1_16k_token_exact": true,
+  "phase1_32k_token_exact": true,
+  "phase2_executed": false,
+  "full_install_executed": false,
+  "performance_ab_executed": false,
+  "memory_report_measured": false,
+  "mismatch_pairs": 5,
+  "matched_pairs": 5,
+  "mismatch_token_position": 3,
+  "root_cause": "nondeterministic W4A8/DeepEP output around the third token; boundary variants did not produce a stable fix"
+}

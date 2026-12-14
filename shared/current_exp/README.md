@@ -31,3 +31,9 @@
 - [摘要](20261214_M4_W4A8_OnlineEPLB_boundary_overlap/SUMMARY.json)
 
 最终 `NOOP_AFTER_RECALIBRATION`；并发 overlap `OVERLAP_UNSAFE`；边界提交 8K token mismatch，16K/32K match。
+## 2026-12-14 M5 W4A8 OnlineEPLB correctness
+
+- [报告](20261214_M5_W4A8_OnlineEPLB_correctness/REPORT/M5_ONLINEEPLB_REPORT.md)
+- [摘要](20261214_M5_W4A8_OnlineEPLB_correctness/SUMMARY.json)
+
+最终 `M5_8K_CORRECTNESS_BLOCKER`；8K 10 次配对中 5 次 mismatch，Phase 2 未执行。

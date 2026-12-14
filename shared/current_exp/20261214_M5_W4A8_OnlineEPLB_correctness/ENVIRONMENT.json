@@ -1,0 +1,1 @@
+{"host":"npu1-23","npu_count":16,"npu_model":"Ascend910","model":"/data_lib/data/models/GLM-5.2-w4a8","sglang":"0.5.20","torch":"2.10.0+cpu","torch_npu":"2.10.0","deep_ep":"1.0.0+d9261669.cann.9.0.0.b250","cann":"9.0.0","parallelism":"TP16/EP16/DP1","acl_format_mode":"SGLANG_NPU_DISABLE_ACL_FORMAT_WEIGHT=1","start_commit":"891e8da","service_clean":true}

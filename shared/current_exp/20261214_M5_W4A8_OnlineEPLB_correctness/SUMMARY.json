@@ -1,0 +1,17 @@
+{
+  "campaign": "20261214_112725_M5_W4A8_OnlineEPLB_correctness",
+  "start_commit": "891e8da",
+  "final_decision": "M5_8K_CORRECTNESS_BLOCKER",
+  "overlap_status": "OVERLAP_UNSAFE",
+  "phase": "phase1_correctness_only",
+  "fixed_action": {"model_layer":17,"plan_layer":14,"expert":137,"source_rank":8,"owner_rank":10,"slot":20,"split":"3/4"},
+  "pairs": 10,
+  "matched_pairs": 5,
+  "mismatched_pairs": 5,
+  "first_two_tokens_stable": true,
+  "difference_position": 3,
+  "phase2_executed": false,
+  "performance_ab_executed": false,
+  "memory_report_measured": false,
+  "full_install_executed": false
+}

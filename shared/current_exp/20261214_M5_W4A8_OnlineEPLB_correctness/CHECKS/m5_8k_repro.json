@@ -1,0 +1,182 @@
+{
+  "action": {
+    "expert": 137,
+    "model_layer": 17,
+    "owner_rank": 10,
+    "plan_layer": 14,
+    "slot": 20,
+    "source_rank": 8,
+    "split": "3/4"
+  },
+  "experiments": {
+    "double_buffer": "service terminated on first boundary migration",
+    "fixed_storage_buffer": "service terminated on first boundary migration",
+    "unified_17_expert_core": "service hung/crashed before response"
+  },
+  "first_two_tokens_stable": true,
+  "match_count": 5,
+  "mismatch_count": 5,
+  "pairs": [
+    {
+      "boundary_hash": "a60cb8c460c33ee92420420e570e0e1affa5b330ffffb7d36cbc610c73e52690",
+      "boundary_ids": [
+        198,
+        198,
+        12
+      ],
+      "i": 1,
+      "match": false,
+      "q0_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "q0_ids": [
+        198,
+        198,
+        154842
+      ]
+    },
+    {
+      "boundary_hash": "a60cb8c460c33ee92420420e570e0e1affa5b330ffffb7d36cbc610c73e52690",
+      "boundary_ids": [
+        198,
+        198,
+        12
+      ],
+      "i": 2,
+      "match": true,
+      "q0_hash": "a60cb8c460c33ee92420420e570e0e1affa5b330ffffb7d36cbc610c73e52690",
+      "q0_ids": [
+        198,
+        198,
+        12
+      ]
+    },
+    {
+      "boundary_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "boundary_ids": [
+        198,
+        198,
+        154842
+      ],
+      "i": 3,
+      "match": true,
+      "q0_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "q0_ids": [
+        198,
+        198,
+        154842
+      ]
+    },
+    {
+      "boundary_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "boundary_ids": [
+        198,
+        198,
+        154842
+      ],
+      "i": 4,
+      "match": true,
+      "q0_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "q0_ids": [
+        198,
+        198,
+        154842
+      ]
+    },
+    {
+      "boundary_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "boundary_ids": [
+        198,
+        198,
+        154842
+      ],
+      "i": 5,
+      "match": true,
+      "q0_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "q0_ids": [
+        198,
+        198,
+        154842
+      ]
+    },
+    {
+      "boundary_hash": "00efda2ef52af62efe55bfdef98ef40c231bd12d7fd27ef67ce5e0e0ddc6388b",
+      "boundary_ids": [
+        198,
+        198,
+        154827
+      ],
+      "i": 6,
+      "match": false,
+      "q0_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "q0_ids": [
+        198,
+        198,
+        154842
+      ]
+    },
+    {
+      "boundary_hash": "a60cb8c460c33ee92420420e570e0e1affa5b330ffffb7d36cbc610c73e52690",
+      "boundary_ids": [
+        198,
+        198,
+        12
+      ],
+      "i": 7,
+      "match": false,
+      "q0_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "q0_ids": [
+        198,
+        198,
+        154842
+      ]
+    },
+    {
+      "boundary_hash": "a85adec15f89203332b34175c6833b84133c4a0124eca290d1ab615c501fa62c",
+      "boundary_ids": [
+        198,
+        198,
+        197
+      ],
+      "i": 8,
+      "match": false,
+      "q0_hash": "00efda2ef52af62efe55bfdef98ef40c231bd12d7fd27ef67ce5e0e0ddc6388b",
+      "q0_ids": [
+        198,
+        198,
+        154827
+      ]
+    },
+    {
+      "boundary_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "boundary_ids": [
+        198,
+        198,
+        154842
+      ],
+      "i": 9,
+      "match": true,
+      "q0_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "q0_ids": [
+        198,
+        198,
+        154842
+      ]
+    },
+    {
+      "boundary_hash": "a60cb8c460c33ee92420420e570e0e1affa5b330ffffb7d36cbc610c73e52690",
+      "boundary_ids": [
+        198,
+        198,
+        12
+      ],
+      "i": 10,
+      "match": false,
+      "q0_hash": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "q0_ids": [
+        198,
+        198,
+        154842
+      ]
+    }
+  ],
+  "variation_only_third_token": true
+}

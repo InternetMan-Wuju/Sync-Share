@@ -1,0 +1,39 @@
+{
+  "K": 32,
+  "actions": [
+    {
+      "expert": 137,
+      "expert_load": 32622,
+      "generation": 15,
+      "layer": 14,
+      "lease": {
+        "expert": 137,
+        "generation": 15,
+        "layer": 14,
+        "owner_rank": 10,
+        "slot_id": 20
+      },
+      "main_tasks": 9313,
+      "model_layer": 17,
+      "owner_rank": 10,
+      "q": 23309,
+      "replica_tasks": 23309,
+      "slot_id": 20,
+      "slot_reuse": true,
+      "source_rank": 8,
+      "split_den": 4,
+      "split_num": 3,
+      "split_ratio": 0.714517810066826,
+      "state_reuse": false,
+      "target_rank": 10
+    }
+  ],
+  "enabled": true,
+  "ep": 16,
+  "local_comm_per_rank": 17,
+  "log_dir": "/exp-logs/m4",
+  "main_per_rank": 16,
+  "marker": "/exp-logs/active_request.json",
+  "num_experts": 272,
+  "use_new_group": true
+}

@@ -10,6 +10,7 @@
 
 ## 当前内容
 
+- [M5 W4A8 OnlineEPLB correctness（2026-12-14）](shared/current_exp/20261214_M5_W4A8_OnlineEPLB_correctness/REPORT/M5_ONLINEEPLB_REPORT.md)：8K 单 action boundary 复现为 `M5_8K_CORRECTNESS_BLOCKER`，Phase 2 未执行。
 - [M4 W4A8 OnlineEPLB boundary/overlap（2026-12-14）](shared/current_exp/20261214_M4_W4A8_OnlineEPLB_boundary_overlap/REPORT/M4_ONLINEEPLB_REPORT.md)：A/B/C/G 安全，D/E/F/H 并发迁移失败；最终 `NOOP_AFTER_RECALIBRATION`，边界提交 8K 仍不匹配。
 - [M3.2 W4A8 single-dispatch/single-combine global-K32（2026-12-14）](shared/current_exp/20261214_M3_2_W4A8_globalK32_single_dispatch_combine/REPORT/M3_2_SPLIT_PATH_REPORT.md)：272 通信专家单次 dispatch/combine；真实 split 成本后仍为 `NOOP_AFTER_RECALIBRATION`，DeepEP/HCCL overlap 为 `OVERLAP_UNSAFE`。
 - [M3.1 W4A8 global-K32 成本模型与 gated planner（2026-12-14）](shared/current_exp/20261214_M3_1_W4A8_globalK32_cost_model/REPORT/M3_1_COST_MODEL_REPORT.md)：W4A8 真实 8 字段 expert-state 微基准；32K 真实 load 的 2,230 个候选经门控为 `NOOP`，未执行全模型 install。

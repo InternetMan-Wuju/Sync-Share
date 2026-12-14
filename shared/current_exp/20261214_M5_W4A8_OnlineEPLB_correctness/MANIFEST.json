@@ -1,0 +1,134 @@
+{
+  "files": [
+    {
+      "bytes": 877,
+      "path": "CHECKS/artifact_sha256.txt",
+      "sha256": "5c75833d9fdc3c5de7962f7dbb1d81b20436b6a0cb9836e491a5df82c2b9f9fb"
+    },
+    {
+      "bytes": 4173,
+      "path": "CHECKS/m5_8k_repro.json",
+      "sha256": "2a7115af19db18d0cd1b3add56bac5352fbc6557c236d8c0abec4ca48fc48cf6"
+    },
+    {
+      "bytes": 767,
+      "path": "CHECKS/m5_sha256.txt",
+      "sha256": "64acc5af036b2a5c85b8d7ae15c0ea725697a221f8922778f5a53f97811d1495"
+    },
+    {
+      "bytes": 181,
+      "path": "CODE_STATE.json",
+      "sha256": "9261aa8bbcc3ce6f9293f68bbce87ad4a68865dd7e49a017c8289ee267747ff3"
+    },
+    {
+      "bytes": 30250,
+      "path": "COMMANDS/m32_reference.py",
+      "sha256": "ed2996418626ed6f177451d570564afc5af73fa4e887426541e0f857c22a87b6"
+    },
+    {
+      "bytes": 11686,
+      "path": "COMMANDS/m4_hook.py",
+      "sha256": "8b63285d29c9c02081c256ad349f8fd03c87088c7bc82e56e5be5fa4cba97b08"
+    },
+    {
+      "bytes": 13790,
+      "path": "COMMANDS/m5_hook.py",
+      "sha256": "6098306f02b3e9a4824f565a5b53c8af57b1888572031830623f8cc2640c1a51"
+    },
+    {
+      "bytes": 444,
+      "path": "COMMANDS/reproduce_m5.sh",
+      "sha256": "82c8facce22a57d5c4f782ae8bce2b35b3b9fccc93cfda047e784aa7482f6233"
+    },
+    {
+      "bytes": 2747,
+      "path": "COMMANDS/request_with_marker.py",
+      "sha256": "05777e2d988565634c3872ebeba8f42b99d86dec2ed25e9751bcd22a8bbebec1"
+    },
+    {
+      "bytes": 356,
+      "path": "ENVIRONMENT.json",
+      "sha256": "bdaa545270f95d1143c13d56d4886f6dcf1ec928e8161f9fe6c8f93ab5078e8d"
+    },
+    {
+      "bytes": 152,
+      "path": "LAUNCH_CONFIGS/forward_hooks.json",
+      "sha256": "a4210402719237bbc45387037ba2501a6d9c16f9aa8376505d0249eb7920b627"
+    },
+    {
+      "bytes": 3527,
+      "path": "LAUNCH_CONFIGS/serve_m5.sh",
+      "sha256": "102bc50e963850a7f07dfcac635f3c3598a8f3a96d51380f6ac8e11b930b16ef"
+    },
+    {
+      "bytes": 1151,
+      "path": "M5_PLAN.md",
+      "sha256": "197e252670a2e47299a956950b923cc1b56920592e14fd1f41bdb2310d0d41c5"
+    },
+    {
+      "bytes": 234,
+      "path": "MODEL_CONFIG.json",
+      "sha256": "eab77dfa7a0fad1140d6b692df82cbd50129217099e1997d7214b1ea6a2c2e4b"
+    },
+    {
+      "bytes": 561,
+      "path": "README.md",
+      "sha256": "9bd693bccbe401b790b292f9af462349b0222ec0e1ca94e441e982f4a293d45d"
+    },
+    {
+      "bytes": 2280,
+      "path": "REPORT/M5_8K_CORRECTNESS_ROOT_CAUSE.md",
+      "sha256": "da31a10efc996da1e85de535ac5dd9e4b7f54a3d01974ddac1fbd546aba7a094"
+    },
+    {
+      "bytes": 1072,
+      "path": "REPORT/M5_ONLINEEPLB_REPORT.md",
+      "sha256": "9c6d6513cf67c3b32f80b22d24e51bad3ccecdf8dfd03145817193c1a682f192"
+    },
+    {
+      "bytes": 3343,
+      "path": "RESULTS/M5_BOUNDARY_PREFETCH_COST_MODEL.json",
+      "sha256": "5b0ae9eafa2e8acaed95d89dad595971f67cf9559e638be038c1c3487cf5880a"
+    },
+    {
+      "bytes": 171,
+      "path": "RESULTS/M5_MEMORY_REPORT.json",
+      "sha256": "c0435739859c120ca438518c542ed9c3cbf4bf2cdee203ff9b9303652bd99b35"
+    },
+    {
+      "bytes": 135,
+      "path": "RESULTS/M5_PERFORMANCE_AB.json",
+      "sha256": "d54d382d108c17716a87e945b982939964075c267a64450a9b8521bbc240808c"
+    },
+    {
+      "bytes": 528,
+      "path": "RESULTS/STAGE_STATUS.json",
+      "sha256": "649417bd22fda1f1ebd57dbf201b2581479416e805a943e54a8b183b1cc0e5d8"
+    },
+    {
+      "bytes": 602,
+      "path": "SUMMARY.json",
+      "sha256": "db4c86d10a530f9c2b4e222c36337c4ab1476130aa859cfa7c20d1ffa47407f1"
+    },
+    {
+      "bytes": 328,
+      "path": "TRACE_MANIFEST.json",
+      "sha256": "13895279198500496e9b520e92b60fbe2f649744c35f0e87bc64d5f0da9246f1"
+    },
+    {
+      "bytes": 816,
+      "path": "control/m4.json",
+      "sha256": "b8f1cdf048f694fe0ffb497cc0a650a40bb7432a546f80f7f1778d19a174451d"
+    },
+    {
+      "bytes": 816,
+      "path": "control/m4_single_action.json",
+      "sha256": "b8f1cdf048f694fe0ffb497cc0a650a40bb7432a546f80f7f1778d19a174451d"
+    },
+    {
+      "bytes": 862,
+      "path": "tests/test_m5.py",
+      "sha256": "36b05d18bffc687bce22a3950c39aacd9946c5028a41902b9efa399eb48acd83"
+    }
+  ]
+}
