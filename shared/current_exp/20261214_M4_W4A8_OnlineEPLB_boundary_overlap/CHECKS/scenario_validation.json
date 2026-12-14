@@ -1,0 +1,18 @@
+{
+  "all_services_cleaned": true,
+  "error_class": "Invalid attr=601 / aclnnCamMoeCombineNormal / vector-core / HCCL watchdog / timeout",
+  "ok": true,
+  "q0_and_qpositive_covered": true,
+  "safe_scenarios": [
+    "A",
+    "B",
+    "C",
+    "G"
+  ],
+  "unsafe_scenarios": [
+    "D",
+    "E",
+    "F",
+    "H"
+  ]
+}

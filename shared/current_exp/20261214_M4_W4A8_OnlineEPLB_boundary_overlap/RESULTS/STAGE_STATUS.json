@@ -1,0 +1,28 @@
+{
+  "K_used": 0,
+  "accepted": 0,
+  "boundary_16k_token_match": true,
+  "boundary_32k_token_match": true,
+  "boundary_8k_token_match": false,
+  "boundary_commit_status": "BOUNDARY_ONLY_PARTIAL_CORRECTNESS",
+  "defer": 61,
+  "final_decision": "NOOP_AFTER_RECALIBRATION",
+  "formal_performance_matrix_executed": false,
+  "full_install_executed": false,
+  "gated_plan_status": "NOOP",
+  "overlap_status": "OVERLAP_UNSAFE",
+  "rejected": 2169,
+  "reuse_groups_n30": true,
+  "safe_scenarios": [
+    "A",
+    "B",
+    "C",
+    "G"
+  ],
+  "unsafe_scenarios": [
+    "D",
+    "E",
+    "F",
+    "H"
+  ]
+}

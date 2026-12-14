@@ -1,0 +1,1 @@
+[{"name":"m4_scenarios","target_modules":["model.layers.*.mlp"],"hook_factory":"m4_hook:make_hook","config":{"config_json":"/runexp/control/m4.json"}}]

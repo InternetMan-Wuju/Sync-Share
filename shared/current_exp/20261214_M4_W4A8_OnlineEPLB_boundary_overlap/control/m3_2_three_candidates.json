@@ -1,0 +1,99 @@
+{
+  "K": 32,
+  "actions": [
+    {
+      "expert": 137,
+      "expert_load": 32622,
+      "generation": 15,
+      "layer": 14,
+      "lease": {
+        "expert": 137,
+        "generation": 15,
+        "layer": 14,
+        "owner_rank": 10,
+        "slot_id": 20
+      },
+      "main_tasks": 9313,
+      "model_layer": 17,
+      "owner_rank": 10,
+      "q": 23309,
+      "replica_tasks": 23309,
+      "slot_id": 20,
+      "slot_reuse": true,
+      "source_rank": 8,
+      "split_den": 4,
+      "split_num": 3,
+      "split_ratio": 0.714517810066826,
+      "state_reuse": false,
+      "target_rank": 10
+    },
+    {
+      "expert": 16,
+      "expert_load": 32748,
+      "generation": 16,
+      "layer": 16,
+      "lease": {
+        "expert": 16,
+        "generation": 16,
+        "layer": 16,
+        "owner_rank": 0,
+        "slot_id": 0
+      },
+      "main_tasks": 16545,
+      "model_layer": 19,
+      "owner_rank": 0,
+      "q": 16203,
+      "replica_tasks": 16203,
+      "slot_id": 0,
+      "slot_reuse": true,
+      "source_rank": 1,
+      "split_den": 2,
+      "split_num": 1,
+      "split_ratio": 0.4947783070721876,
+      "state_reuse": false,
+      "target_rank": 0
+    },
+    {
+      "expert": 136,
+      "expert_load": 22663,
+      "generation": 17,
+      "layer": 18,
+      "lease": {
+        "expert": 136,
+        "generation": 17,
+        "layer": 18,
+        "owner_rank": 0,
+        "slot_id": 1
+      },
+      "main_tasks": 17936,
+      "model_layer": 21,
+      "owner_rank": 0,
+      "q": 4727,
+      "replica_tasks": 4727,
+      "slot_id": 1,
+      "slot_reuse": true,
+      "source_rank": 8,
+      "split_den": 4,
+      "split_num": 1,
+      "split_ratio": 0.20857785818294136,
+      "state_reuse": false,
+      "target_rank": 0
+    }
+  ],
+  "debug_bypass_core": false,
+  "debug_bypass_main_core": false,
+  "debug_bypass_replica_core": false,
+  "debug_only_layers": [
+    14,
+    16,
+    18
+  ],
+  "enable_overlap_probe": true,
+  "enabled": true,
+  "ep": 16,
+  "local_comm_per_rank": 17,
+  "log_dir": "/exp-logs/m32",
+  "main_per_rank": 16,
+  "marker": "/exp-logs/active_request.json",
+  "num_experts": 272
+}

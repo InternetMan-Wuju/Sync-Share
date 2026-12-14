@@ -1,0 +1,13 @@
+{
+  "comm_layout": {
+    "local_experts_per_rank": 17,
+    "main_remap": "e -> (e//16)*17 + e%16",
+    "num_experts": 272,
+    "replica_comm": "owner_rank*17+16"
+  },
+  "expert_state_bytes": 19038208,
+  "moe_layers": 75,
+  "num_experts": 256,
+  "path": "/data_lib/data/models/GLM-5.2-w4a8",
+  "top_k": 8
+}

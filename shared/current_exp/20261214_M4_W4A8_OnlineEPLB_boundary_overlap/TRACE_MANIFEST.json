@@ -1,0 +1,12 @@
+{
+  "actions_tested": [
+    [
+      17,
+      137
+    ]
+  ],
+  "input_trace_hash": "cd222160c6815f5ce8db984894f40d40880333dfed62139a23b4ffa0464fafe1",
+  "load_sha256": "da110c4e51cb4c7aca2a65b2f8d91627b6ced0594841de547cb9962947fb001e",
+  "map_hash": "7e31de1a0e550cc15cc9eacf1e28bb00b96f1bbb263a3bad84e4858c0bdea7f2",
+  "plan_sha256": "f0c4541aa72466410d1a0827668c34c4bd51891203dbfce94db68493ed695207"
+}

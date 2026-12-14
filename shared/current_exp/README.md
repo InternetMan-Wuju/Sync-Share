@@ -25,3 +25,9 @@
 - [轻量摘要](20261214_M3_2_W4A8_globalK32_single_dispatch_combine/SUMMARY.json)
 
 最终状态 `NOOP_AFTER_RECALIBRATION`；成本模型 `SPLIT_PATH_PARTIAL`；overlap `OVERLAP_UNSAFE`。
+## 2026-12-14 M4 W4A8 OnlineEPLB boundary/overlap
+
+- [报告](20261214_M4_W4A8_OnlineEPLB_boundary_overlap/REPORT/M4_ONLINEEPLB_REPORT.md)
+- [摘要](20261214_M4_W4A8_OnlineEPLB_boundary_overlap/SUMMARY.json)
+
+最终 `NOOP_AFTER_RECALIBRATION`；并发 overlap `OVERLAP_UNSAFE`；边界提交 8K token mismatch，16K/32K match。

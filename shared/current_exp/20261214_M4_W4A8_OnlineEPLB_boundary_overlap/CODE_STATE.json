@@ -1,0 +1,12 @@
+{
+  "campaign_sha256": {
+    "COMMANDS/build_m4_analysis.py": "1f9499f43eaf66c00bbbc1737a556bc2bc1c63c5f3bc4f8989bb13659c6c836d",
+    "COMMANDS/gated_planner_v3.py": "708fb73ba54030c347075dcf1e1ac0defc5052f1b63793719a8177d5a87cea72",
+    "COMMANDS/reproduce_m4.sh": "2ed49e2c84bb2ff70581bb22061f1411e0c042b0890650e6d5dd6808b2115b3b",
+    "LAUNCH_CONFIGS/serve_m4.sh": "ba4891ff3f5b10e2ba36ec636698afe946694e709763ed998f2fea7e42c793c7",
+    "control/m4.json": "b8f1cdf048f694fe0ffb497cc0a650a40bb7432a546f80f7f1778d19a174451d",
+    "plugin/m32_reference.py": "ed2996418626ed6f177451d570564afc5af73fa4e887426541e0f857c22a87b6",
+    "plugin/m4_hook.py": "8b63285d29c9c02081c256ad349f8fd03c87088c7bc82e56e5be5fa4cba97b08"
+  },
+  "start_commit": "3d3b290"
+}

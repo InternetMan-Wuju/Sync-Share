@@ -1,0 +1,10 @@
+{
+  "ok": false,
+  "reason": "8K token IDs mismatch for the single-action 3/4 boundary prototype",
+  "8k_match": false,
+  "16k_match": true,
+  "32k_match": true,
+  "boundary_samples_n": 30,
+  "reuse_horizon_samples_n": 30,
+  "safe_for_service_smoke": false
+}

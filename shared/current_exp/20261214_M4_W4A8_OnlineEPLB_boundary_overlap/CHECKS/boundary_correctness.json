@@ -1,0 +1,27 @@
+{
+  "note": "M4 single-action 3/4 boundary prototype; 8K mismatch is a blocking correctness result",
+  "ok": false,
+  "results": {
+    "16384": {
+      "boundary": "87c6e405d249665de5a43c00ffb055ae699df0ff34d00c02e5b47ef4bb6528cd",
+      "boundary_ttft_s": 6.076058587990701,
+      "match": true,
+      "q0": "87c6e405d249665de5a43c00ffb055ae699df0ff34d00c02e5b47ef4bb6528cd",
+      "q0_ttft_s": 6.09020408987999
+    },
+    "32768": {
+      "boundary": "7beefbbfc77a65407893716b5059f254c41fd7149e5f9cd297f4c5273134a131",
+      "boundary_ttft_s": 12.514453364070505,
+      "match": true,
+      "q0": "7beefbbfc77a65407893716b5059f254c41fd7149e5f9cd297f4c5273134a131",
+      "q0_ttft_s": 12.537995958002284
+    },
+    "8192": {
+      "boundary": "a60cb8c460c33ee92420420e570e0e1affa5b330ffffb7d36cbc610c73e52690",
+      "boundary_ttft_s": 5.9358903400134295,
+      "match": false,
+      "q0": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+      "q0_ttft_s": 5.091231032973155
+    }
+  }
+}

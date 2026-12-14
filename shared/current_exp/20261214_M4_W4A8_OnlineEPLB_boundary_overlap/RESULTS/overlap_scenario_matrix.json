@@ -1,0 +1,129 @@
+{
+  "first_error": "Invalid attr=601 / aclnnCamMoeCombineNormal / vector-core / HCCL watchdog in M3.2 and M4 concurrent cases",
+  "matrix": {
+    "A": {
+      "q0": {
+        "output_count": 3,
+        "scenario_rc": 0,
+        "setup_rc": 0,
+        "valid": true
+      },
+      "qpositive": {
+        "output_count": 3,
+        "scenario_rc": 0,
+        "setup_rc": 0,
+        "valid": true
+      }
+    },
+    "B": {
+      "q0": {
+        "output_count": 3,
+        "scenario_rc": 0,
+        "setup_rc": 0,
+        "valid": true
+      },
+      "qpositive": {
+        "output_count": 3,
+        "scenario_rc": 0,
+        "setup_rc": 0,
+        "valid": true
+      }
+    },
+    "C": {
+      "q0": {
+        "output_count": 3,
+        "scenario_rc": 0,
+        "setup_rc": 0,
+        "valid": true
+      },
+      "qpositive": {
+        "output_count": 3,
+        "scenario_rc": 0,
+        "setup_rc": 0,
+        "valid": true
+      }
+    },
+    "D": {
+      "q0": {
+        "output_count": 0,
+        "scenario_rc": 124,
+        "setup_rc": 0,
+        "valid": false
+      },
+      "qpositive": {
+        "output_count": 0,
+        "scenario_rc": 124,
+        "setup_rc": 0,
+        "valid": false
+      }
+    },
+    "E": {
+      "q0": {
+        "output_count": 0,
+        "scenario_rc": 124,
+        "setup_rc": 0,
+        "valid": false
+      },
+      "qpositive": {
+        "output_count": 0,
+        "scenario_rc": 124,
+        "setup_rc": 0,
+        "valid": false
+      }
+    },
+    "F": {
+      "q0": {
+        "output_count": 0,
+        "scenario_rc": 124,
+        "setup_rc": 0,
+        "valid": false
+      },
+      "qpositive": {
+        "output_count": 0,
+        "scenario_rc": 124,
+        "setup_rc": 0,
+        "valid": false
+      }
+    },
+    "G": {
+      "q0": {
+        "output_count": 3,
+        "scenario_rc": 0,
+        "setup_rc": 0,
+        "valid": true
+      },
+      "qpositive": {
+        "output_count": 3,
+        "scenario_rc": 0,
+        "setup_rc": 0,
+        "valid": true
+      }
+    },
+    "H": {
+      "q0": {
+        "output_count": 0,
+        "scenario_rc": 124,
+        "setup_rc": 0,
+        "valid": false
+      },
+      "qpositive": {
+        "output_count": 0,
+        "scenario_rc": 124,
+        "setup_rc": 0,
+        "valid": false
+      }
+    }
+  },
+  "safe_scenarios": [
+    "A",
+    "B",
+    "C",
+    "G"
+  ],
+  "unsafe_scenarios": [
+    "D",
+    "E",
+    "F",
+    "H"
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "boundary": {
+    "metrics": {
+      "owner": {
+        "commit": {
+          "max": 0.0013582119718194008,
+          "n": 30,
+          "p50": 0.00035057286731898785,
+          "p95": 0.0004811449907720089
+        },
+        "prepare": {
+          "max": 0.00018029101192951202,
+          "n": 30,
+          "p50": 0.00014719611499458551,
+          "p95": 0.00016768090426921844
+        },
+        "total_wait": {
+          "max": 0.0028509339317679405,
+          "n": 30,
+          "p50": 0.0009831434581428766,
+          "p95": 0.0016585050616413355
+        },
+        "transfer_wait": {
+          "max": 0.0014927219599485397,
+          "n": 30,
+          "p50": 0.0006484760669991374,
+          "p95": 0.0013004220090806484
+        }
+      },
+      "source": {
+        "commit": {
+          "max": 0.001473132986575365,
+          "n": 30,
+          "p50": 0.00034102797508239746,
+          "p95": 0.0004391539841890335
+        },
+        "prepare": {
+          "max": 0.00041965302079916,
+          "n": 30,
+          "p50": 0.000381503370590508,
+          "p95": 0.00039927312172949314
+        },
+        "total_wait": {
+          "max": 0.002490862039849162,
+          "n": 30,
+          "p50": 0.0005727049428969622,
+          "p95": 0.0006802259013056755
+        },
+        "transfer_wait": {
+          "max": 0.001017729053273797,
+          "n": 30,
+          "p50": 0.00023241702001541853,
+          "p95": 0.00037058303132653236
+        }
+      }
+    },
+    "path": "chunk_or_request_boundary_sync",
+    "samples_per_group": 30
+  },
+  "campaign": "20261214_085423_M4_W4A8_OnlineEPLB_boundary_overlap",
+  "correctness": {
+    "note": "M4 single-action 3/4 boundary prototype; 8K mismatch is a blocking correctness result",
+    "ok": false,
+    "results": {
+      "16384": {
+        "boundary": "87c6e405d249665de5a43c00ffb055ae699df0ff34d00c02e5b47ef4bb6528cd",
+        "boundary_ttft_s": 6.076058587990701,
+        "match": true,
+        "q0": "87c6e405d249665de5a43c00ffb055ae699df0ff34d00c02e5b47ef4bb6528cd",
+        "q0_ttft_s": 6.09020408987999
+      },
+      "32768": {
+        "boundary": "7beefbbfc77a65407893716b5059f254c41fd7149e5f9cd297f4c5273134a131",
+        "boundary_ttft_s": 12.514453364070505,
+        "match": true,
+        "q0": "7beefbbfc77a65407893716b5059f254c41fd7149e5f9cd297f4c5273134a131",
+        "q0_ttft_s": 12.537995958002284
+      },
+      "8192": {
+        "boundary": "a60cb8c460c33ee92420420e570e0e1affa5b330ffffb7d36cbc610c73e52690",
+        "boundary_ttft_s": 5.9358903400134295,
+        "match": false,
+        "q0": "5afe2c8613e2a23039d6668887412977bcdff9a016510b967d36ccee312401b6",
+        "q0_ttft_s": 5.091231032973155
+      }
+    }
+  },
+  "final_decision": "NOOP_AFTER_RECALIBRATION",
+  "gated_plan": {
+    "best_candidate": {
+      "C_upper": 305.7729876864424,
+      "break_even_reuses": 73,
+      "critical_path_after": 32850,
+      "critical_path_before": 59405,
+      "decision": "DEFER",
+      "delta_T_lower": 4.201925760733971,
+      "expert": 12,
+      "layer": 18,
+      "q": 28092,
+      "reason": "benefit_and_cost_intervals_overlap"
+    },
+    "plan_hash": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+    "status": "NOOP",
+    "summary": {
+      "K_budget": 32,
+      "K_used": 0,
+      "accepted_action_count": 0,
+      "best_candidate_break_even_reuses": 73,
+      "defer_action_count": 61,
+      "estimated_commit_pause_ms": 0,
+      "estimated_exposed_bubble_ms": 0,
+      "estimated_net_benefit_ms": 0,
+      "estimated_total_transfer_bytes": 0,
+      "expected_install_count": 0,
+      "expected_reuse_count": 0,
+      "gate_effective": true,
+      "is_noop": true,
+      "original_action_count": 2230,
+      "overlap_status": "OVERLAP_UNSAFE",
+      "rejected_action_count": 2169
+    }
+  },
+  "not_done": [
+    "safe foreground overlap",
+    "full 2230-action install",
+    "ranked 1-3 candidate service smoke"
+  ],
+  "overlap_status": "OVERLAP_UNSAFE",
+  "remote_campaign_path": "/home/chengyetai/workspace/current_exp/20261214_085423_M4_W4A8_OnlineEPLB_boundary_overlap",
+  "reuse_reinstall": {
+    "horizons": {
+      "reinstall_microbench": {
+        "1": {
+          "max": 4.819990135729313e-05,
+          "n": 30,
+          "p50": 4.479498602449894e-05,
+          "p95": 4.7730980440974236e-05
+        },
+        "2": {
+          "max": 5.069980397820473e-05,
+          "n": 30,
+          "p50": 4.550488665699959e-05,
+          "p95": 4.789000377058983e-05
+        },
+        "4": {
+          "max": 7.031089626252651e-05,
+          "n": 30,
+          "p50": 4.5860535465180874e-05,
+          "p95": 6.235996261239052e-05
+        },
+        "8": {
+          "max": 4.824995994567871e-05,
+          "n": 30,
+          "p50": 4.561047535389662e-05,
+          "p95": 4.74702101200819e-05
+        }
+      },
+      "reuse_microbench": {
+        "1": {
+          "max": 4.7449953854084015e-05,
+          "n": 30,
+          "p50": 3.558001480996609e-05,
+          "p95": 4.251999780535698e-05
+        },
+        "16": {
+          "max": 4.190998151898384e-05,
+          "n": 30,
+          "p50": 3.972055856138468e-05,
+          "p95": 4.096003249287605e-05
+        },
+        "2": {
+          "max": 3.774999640882015e-05,
+          "n": 30,
+          "p50": 3.511051181703806e-05,
+          "p95": 3.6980025470256805e-05
+        },
+        "32": {
+          "max": 4.7350069507956505e-05,
+          "n": 30,
+          "p50": 4.5105465687811375e-05,
+          "p95": 4.705996252596378e-05
+        },
+        "4": {
+          "max": 3.875093534588814e-05,
+          "n": 30,
+          "p50": 3.553065471351147e-05,
+          "p95": 3.721984103322029e-05
+        },
+        "8": {
+          "max": 4.02799341827631e-05,
+          "n": 30,
+          "p50": 3.697501961141825e-05,
+          "p95": 3.9800070226192474e-05
+        }
+      }
+    },
+    "reinstall_wait": {
+      "commit": {
+        "max": 0.0006253449246287346,
+        "n": 120,
+        "p50": 0.00028984795790165663,
+        "p95": 0.0003356130328029394
+      },
+      "transfer_wait": {
+        "max": 0.0010402488987892866,
+        "n": 120,
+        "p50": 0.0005134888924658298,
+        "p95": 0.000569844851270318
+      },
+      "wait": {
+        "max": 0.0013718719128519297,
+        "n": 120,
+        "p50": 0.0007979220245033503,
+        "p95": 0.0009148279204964638
+      }
+    }
+  },
+  "safe_scenarios": [
+    "A",
+    "B",
+    "C",
+    "G"
+  ],
+  "start_commit": "3d3b290",
+  "unsafe_scenarios": [
+    "D",
+    "E",
+    "F",
+    "H"
+  ],
+  "validation": {
+    "boundary": {
+      "16k_match": true,
+      "32k_match": true,
+      "8k_match": false,
+      "boundary_samples_n": 30,
+      "ok": false,
+      "reason": "8K token IDs mismatch for the single-action 3/4 boundary prototype",
+      "reuse_horizon_samples_n": 30,
+      "safe_for_service_smoke": false
+    },
+    "hash": {
+      "ok": true,
+      "plan_hash": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+      "rank_branch_hashes": {
+        "0": "1dd7272bfac1cc7e40394b879511d9f99f7c7d3ac4bbe1ccaef61cf1dc472605",
+        "1": "80c109b580670a0dfdffccab9cbc253db780057c4158222430e8ac8d57af942e",
+        "10": "76249a058aa69dc106b6e0ca73dc6cd1562cfbcc456a41bf80e336d05927aebf",
+        "11": "a639aaca340e0425029995e20b28b9ce6e3587e9fc019d8e333ceb48e5a35dfe",
+        "12": "5c418c8e7bafe5fbd260031cb0c560ed1fd0924f7f01fa8a094ff5c00d20b92f",
+        "13": "69650ae06a378cc7c9eec1e523224017d123adbd55fd7bbd7a9481d790db0b66",
+        "14": "da5dfca19c26dbd43b3980498bc65bfa4a3f19a7a66d8384e63ed5e89d3df840",
+        "15": "ca4c6b383abba54be30f6e32e710026e0f1b463df419dbab405025c09ac0ecf9",
+        "2": "5f049492d51a233a90c4287a335d30fa8cca5ad30453543fab334b32d14ab412",
+        "3": "ad307d84e0423344d184e51fa816a7e95f6469c7fead0cc411fb3ba72a3fb7aa",
+        "4": "49a83253f159f652138461e039997f23041e3b33b7832781b3a2c11e3acb558f",
+        "5": "f4433c175de9d24fe8c01242ce27cb15e260da3e391f83a9136dec9d6bf43d56",
+        "6": "279f8c27f047b31de7c8fef1a8a6e3ec16229f3fe702e269606a442ccf1a21ae",
+        "7": "43e9c6ffcf03c5485113e5c2cf33f3ca145e0f1d1319b20955a266ce5d31d330",
+        "8": "631e6549e60b9d4403ec90a23c6141860326cbb2ece03c715078686b54df1ec6",
+        "9": "198287a2c1de30b1b8093772567f1e7bdd06495876ed8f4d5c0312296dfa5552"
+      },
+      "rank_plan_hashes": {
+        "0": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "1": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "10": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "11": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "12": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "13": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "14": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "15": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "2": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "3": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "4": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "5": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "6": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "7": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "8": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6",
+        "9": "6f855d3d4fe663d1d6f9c87f3b160ccb029e109d5056259619cafa19d4a9fcd6"
+      },
+      "rank_plan_hashes_equal": true,
+      "rank_view_count": 16
+    },
+    "ledger": {
+      "conservation_violations": 0,
+      "expected_rows": 19200,
+      "ok": true,
+      "rows": 19200
+    },
+    "reuse_counts": {
+      "horizons": {
+        "reinstall_microbench": {
+          "1": {
+            "max": 4.819990135729313e-05,
+            "n": 30,
+            "p50": 4.479498602449894e-05,
+            "p95": 4.7730980440974236e-05
+          },
+          "2": {
+            "max": 5.069980397820473e-05,
+            "n": 30,
+            "p50": 4.550488665699959e-05,
+            "p95": 4.789000377058983e-05
+          },
+          "4": {
+            "max": 7.031089626252651e-05,
+            "n": 30,
+            "p50": 4.5860535465180874e-05,
+            "p95": 6.235996261239052e-05
+          },
+          "8": {
+            "max": 4.824995994567871e-05,
+            "n": 30,
+            "p50": 4.561047535389662e-05,
+            "p95": 4.74702101200819e-05
+          }
+        },
+        "reuse_microbench": {
+          "1": {
+            "max": 4.7449953854084015e-05,
+            "n": 30,
+            "p50": 3.558001480996609e-05,
+            "p95": 4.251999780535698e-05
+          },
+          "16": {
+            "max": 4.190998151898384e-05,
+            "n": 30,
+            "p50": 3.972055856138468e-05,
+            "p95": 4.096003249287605e-05
+          },
+          "2": {
+            "max": 3.774999640882015e-05,
+            "n": 30,
+            "p50": 3.511051181703806e-05,
+            "p95": 3.6980025470256805e-05
+          },
+          "32": {
+            "max": 4.7350069507956505e-05,
+            "n": 30,
+            "p50": 4.5105465687811375e-05,
+            "p95": 4.705996252596378e-05
+          },
+          "4": {
+            "max": 3.875093534588814e-05,
+            "n": 30,
+            "p50": 3.553065471351147e-05,
+            "p95": 3.721984103322029e-05
+          },
+          "8": {
+            "max": 4.02799341827631e-05,
+            "n": 30,
+            "p50": 3.697501961141825e-05,
+            "p95": 3.9800070226192474e-05
+          }
+        }
+      },
+      "ok": true
+    },
+    "scenario": {
+      "all_services_cleaned": true,
+      "error_class": "Invalid attr=601 / aclnnCamMoeCombineNormal / vector-core / HCCL watchdog / timeout",
+      "ok": true,
+      "q0_and_qpositive_covered": true,
+      "safe_scenarios": [
+        "A",
+        "B",
+        "C",
+        "G"
+      ],
+      "unsafe_scenarios": [
+        "D",
+        "E",
+        "F",
+        "H"
+      ]
+    },
+    "slot": {
+      "K_budget": 32,
+      "layer_local_pool_detected": false,
+      "ok": true,
+      "owner_by_slot": {},
+      "slot_ids": [],
+      "slots_used": 0
+    }
+  }
+}

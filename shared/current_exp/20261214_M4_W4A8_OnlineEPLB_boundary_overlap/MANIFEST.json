@@ -1,0 +1,194 @@
+{
+  "files": [
+    {
+      "bytes": 1008,
+      "path": "CHECKS/boundary_correctness.json",
+      "sha256": "2c531ebde815b6e2deb57b77f454fd8e1979116a04ed270b9b576b361887e191"
+    },
+    {
+      "bytes": 259,
+      "path": "CHECKS/boundary_validation.json",
+      "sha256": "058676c0a4d9d0cc31a4a13a4fd1a318202fb775260aef86c3e642d70c158928"
+    },
+    {
+      "bytes": 2693,
+      "path": "CHECKS/plan_hash_validation_v3.json",
+      "sha256": "020091953c0ca705dc8b4528d4ca3f3213c650ef7563a05bd85350b32f7cd2bf"
+    },
+    {
+      "bytes": 1632,
+      "path": "CHECKS/reuse_sample_count.json",
+      "sha256": "429f88e0d6883f2f6c564df9069764f350c73c4405c91262b150e2578b6c33b2"
+    },
+    {
+      "bytes": 315,
+      "path": "CHECKS/scenario_validation.json",
+      "sha256": "0a1be763e21eae43982f3156ba7e1123f33218461b57e75e14134ef3e74f2d6b"
+    },
+    {
+      "bytes": 133,
+      "path": "CHECKS/slot_budget_validation_v3.json",
+      "sha256": "f08a281c2d05f8d081a56513ca6979c9ad77d77c4f90a39c6ca72f7793a9b7c6"
+    },
+    {
+      "bytes": 92,
+      "path": "CHECKS/task_ledger_validation_v3.json",
+      "sha256": "3ea4aea2497a5454e61726ab1f0e3ccf7bc5f80a72f9ac90f0bf5d66fab077ce"
+    },
+    {
+      "bytes": 753,
+      "path": "CODE_STATE.json",
+      "sha256": "cd938f5578bc6ef51720fc1f5be1435995787241d1cc8cd5444816b5ce7052da"
+    },
+    {
+      "bytes": 5416,
+      "path": "COMMANDS/build_m4_analysis.py",
+      "sha256": "1f9499f43eaf66c00bbbc1737a556bc2bc1c63c5f3bc4f8989bb13659c6c836d"
+    },
+    {
+      "bytes": 9869,
+      "path": "COMMANDS/gated_planner_v3.py",
+      "sha256": "708fb73ba54030c347075dcf1e1ac0defc5052f1b63793719a8177d5a87cea72"
+    },
+    {
+      "bytes": 30250,
+      "path": "COMMANDS/m32_reference.py",
+      "sha256": "ed2996418626ed6f177451d570564afc5af73fa4e887426541e0f857c22a87b6"
+    },
+    {
+      "bytes": 11686,
+      "path": "COMMANDS/m4_hook.py",
+      "sha256": "8b63285d29c9c02081c256ad349f8fd03c87088c7bc82e56e5be5fa4cba97b08"
+    },
+    {
+      "bytes": 1486,
+      "path": "COMMANDS/reproduce_m4.sh",
+      "sha256": "2ed49e2c84bb2ff70581bb22061f1411e0c042b0890650e6d5dd6808b2115b3b"
+    },
+    {
+      "bytes": 2747,
+      "path": "COMMANDS/request_with_marker.py",
+      "sha256": "05777e2d988565634c3872ebeba8f42b99d86dec2ed25e9751bcd22a8bbebec1"
+    },
+    {
+      "bytes": 2222,
+      "path": "COMMANDS/run_boundary.sh",
+      "sha256": "c1f6443d34014b1e28b4c0f10ee5dac68cde5fe644f1a7a05be466a3fb00224b"
+    },
+    {
+      "bytes": 2864,
+      "path": "COMMANDS/run_scenario.sh",
+      "sha256": "4715e6a2c87518c046c8e464529f8fc906d4b86bfd0615e9f1f1acc71583e46b"
+    },
+    {
+      "bytes": 504,
+      "path": "ENVIRONMENT.json",
+      "sha256": "452b52ffbf6e8b02d172d55b732a1532b3f7e7618ff6ba93cc1f8272992a2cd9"
+    },
+    {
+      "bytes": 152,
+      "path": "LAUNCH_CONFIGS/forward_hooks.json",
+      "sha256": "1170eaa1b2711f37817e93877d8eaf375a4abf838e73a2105d1e2758e4c2636a"
+    },
+    {
+      "bytes": 3527,
+      "path": "LAUNCH_CONFIGS/serve_m4.sh",
+      "sha256": "ba4891ff3f5b10e2ba36ec636698afe946694e709763ed998f2fea7e42c793c7"
+    },
+    {
+      "bytes": 3186,
+      "path": "M4_EXPERIMENT_MATRIX.md",
+      "sha256": "69446007e34741b87674cc5ca514b80cf4a8c8085b4dabda8f337cdaa77ccce7"
+    },
+    {
+      "bytes": 306,
+      "path": "MODEL_CONFIG.json",
+      "sha256": "acc56df17a2530d2e52849b0064bc70ef9592ac06ceec00524f1155bc2ece005"
+    },
+    {
+      "bytes": 444,
+      "path": "README.md",
+      "sha256": "3fafd0a38acb47b437eeb45f986502973ca37ae035176144f68f7c8b29434463"
+    },
+    {
+      "bytes": 206,
+      "path": "REMOTE_ONLY.md",
+      "sha256": "24d09e9310c257855b004fee5a7c801f7d14d68ab09ee208dacae2aac80bfa9c"
+    },
+    {
+      "bytes": 2046,
+      "path": "REPORT/BOUNDARY_COMMIT_REPORT.md",
+      "sha256": "7f0bad56bf548b8880bb2329ff60b0b041f08e02b4f81d675bcb0e59d3fd0730"
+    },
+    {
+      "bytes": 2021,
+      "path": "REPORT/M4_ONLINEEPLB_REPORT.md",
+      "sha256": "f05a22f0ecdc4e82f1b2ebe3e4b7f0f8e5cf13351a01c65fe638ec7a20bb8a88"
+    },
+    {
+      "bytes": 2258,
+      "path": "REPORT/OVERLAP_DEBUG_REPORT.md",
+      "sha256": "c74787db8819b8cdb25c96227d239399a293d0e25bf372dc7d6da2194b759afa"
+    },
+    {
+      "bytes": 595,
+      "path": "RESULTS/STAGE_STATUS.json",
+      "sha256": "cedc4f5a64fdf145ece09a5e05cf1d921ed73da7e66f9fb8eeb2da4f401c849b"
+    },
+    {
+      "bytes": 5710,
+      "path": "RESULTS/boundary_commit_raw.json",
+      "sha256": "b97512e47cd4813ae6f6da5e05e1537823c643cec3a0959340f1c84f4166f097"
+    },
+    {
+      "bytes": 3048,
+      "path": "RESULTS/gated_plan_32k_replay_v3.json",
+      "sha256": "7baa4ec331f8be24880970046c075f60420f37ecea1346c3a2eaa858fbe34854"
+    },
+    {
+      "bytes": 3,
+      "path": "RESULTS/install_events_v3.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 3226,
+      "path": "RESULTS/m4_cost_model.json",
+      "sha256": "0f492afae4d5cbb781797e7984dc1e7cb106572b60f95c58859144839002b2e0"
+    },
+    {
+      "bytes": 2425,
+      "path": "RESULTS/overlap_scenario_matrix.json",
+      "sha256": "6c69badecd8ad65991825a1ecb28c864f24675a5ebe261f1196b8b78f97fa914"
+    },
+    {
+      "bytes": 3,
+      "path": "RESULTS/reuse_events_v3.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 12346,
+      "path": "SUMMARY.json",
+      "sha256": "e04922f0fc4a1ce81957fe6e879afaa0de61aecce46bcd8c595c36cea53ceaef"
+    },
+    {
+      "bytes": 404,
+      "path": "TRACE_MANIFEST.json",
+      "sha256": "846661138856421ba7fcbcaa9836f46accefebbad03df928963af27676ad7ec2"
+    },
+    {
+      "bytes": 2129,
+      "path": "control/m3_2_three_candidates.json",
+      "sha256": "593576469765cdbe5ce1d21a8eda7e0b41b453824c2484289798fdd7dd3ca53b"
+    },
+    {
+      "bytes": 816,
+      "path": "control/m4.json",
+      "sha256": "b8f1cdf048f694fe0ffb497cc0a650a40bb7432a546f80f7f1778d19a174451d"
+    },
+    {
+      "bytes": 1274,
+      "path": "tests/test_m4.py",
+      "sha256": "1bc940f1893ae09ed1657d56bb6d7050d677dbe1aacd8b7a7fc77a13d4311018"
+    }
+  ]
+}
